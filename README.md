@@ -1,6 +1,6 @@
 ### Hi, I'm Akshaya 👋
 
-**CS undergrad at VIT, Vellore.** I like the hard part of a project: transactions that never hand out the same blood bag twice, models tested on traffic they've never seen, and apps people actually want to open again tomorrow.
+**CS undergrad at VIT, Vellore.** I like the hard part of a project: transactions that never hand out the same blood bag twice, models tested on traffic they've never seen, energy estimates checked against real runs, and apps people actually want to open again tomorrow.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshaya-rajan-12a874317/)
 ![Location](https://img.shields.io/badge/📍_Vellore,_India-555)
@@ -13,6 +13,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | 🩸 **[HemoLink](https://github.com/akshaya-codes/hemolink)** | Blood bank & emergency donor network. FEFO allocation with PostgreSQL row locks, then MongoDB geospatial donor matching when stock runs out | React · Express · PostgreSQL · MongoDB |
+| 🌿 **[EcoLens](https://github.com/akshaya-codes/ecolens)** | Green code analyzer. Calibrates per-operation energy on your own CPU, prices every line, suggests rewrites, then compiles and runs both versions to verify the saving | Python · FastAPI · C · JavaScript |
 | 🛡️ **[Network Anomaly Detection](https://github.com/akshaya-codes/network-anomaly-detection)** | Can an intrusion detector use 70% fewer features? RFE vs. mutual information vs. correlation on CICIDS2017, with honest cross-day results | Python · scikit-learn · SHAP |
 | 🎮 **[Gamified Study Planner](https://github.com/akshaya-codes/gamified-study-planner)** · [**live demo**](https://akshaya-codes.github.io/gamified-study-planner/) | Tasks, notes, Pomodoro, points and daily streaks. A to-do list that pays you in confetti | React · Express · SQLite |
 | 🏆 **[BeatBlitz Awards](https://github.com/akshaya-codes/Award_Management_System)** | Music award voting system with voter/admin roles and pie-chart results | Python · MySQL · Matplotlib |
@@ -21,12 +22,14 @@
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=databricks&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
@@ -40,7 +43,7 @@
 #### 💡 Things I care about
 
 - **Correctness under pressure:** concurrency, transactions, idempotency
-- **Honest evaluation:** a model that scores 99.9% on Tuesday and 0% on Wednesday is a finding, not a footnote
+- **Honest evaluation:** a model that scores 99.9% on Tuesday and 0% on Wednesday is a finding, not a footnote. So is an energy model that predicts 85% and measures 71%
 - **Software people enjoy using:** small touches like streaks and confetti matter
 
 <sub>📫 The best way to reach me is [LinkedIn](https://www.linkedin.com/in/akshaya-rajan-12a874317/).</sub>
