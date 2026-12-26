@@ -12,7 +12,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🩸 **[HemoLink](https://github.com/akshaya-codes/hemolink)** | Blood bank & emergency donor network. FEFO allocation with PostgreSQL row locks, then MongoDB geospatial donor matching when stock runs out | React · Express · PostgreSQL · MongoDB |
+| 🩸 **[HemoLink](https://github.com/akshaya-codes/hemolink)** · [**live demo**](https://hemolink-iu68.onrender.com) | Blood bank & emergency donor network. FEFO allocation with PostgreSQL row locks, then MongoDB geospatial donor matching when stock runs out | React · Express · PostgreSQL · MongoDB |
 | 🌿 **[EcoLens](https://github.com/akshaya-codes/ecolens)** · [**live demo**](https://akshaya-codes.github.io/ecolens/) | Green code analyzer. Calibrates per-operation energy on your own CPU, prices every line, suggests rewrites, then compiles and runs both versions to verify the saving | Python · FastAPI · C · JavaScript |
 | 🛡️ **[Network Anomaly Detection](https://github.com/akshaya-codes/network-anomaly-detection)** | Can an intrusion detector use 70% fewer features? RFE vs. mutual information vs. correlation on CICIDS2017, with honest cross-day results | Python · scikit-learn · SHAP |
 | 🎮 **[Gamified Study Planner](https://github.com/akshaya-codes/gamified-study-planner)** · [**live demo**](https://akshaya-codes.github.io/gamified-study-planner/) | Tasks, notes, Pomodoro, points and daily streaks. A to-do list that pays you in confetti | React · Express · SQLite |
