@@ -2,7 +2,8 @@
 
 **CS undergrad at VIT, Vellore.** I like the hard part of a project: transactions that never hand out the same blood bag twice, models tested on traffic they've never seen, energy estimates checked against real runs, and apps people actually want to open again tomorrow.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshaya-rajan-12a874317/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshaya-rajan-cse/)
+[![Resume](https://img.shields.io/badge/Resume-PDF-111?logo=readthedocs&logoColor=white)](https://akshaya-rajan-portfolio.vercel.app/assets/Akshaya_Rajan_Resume.pdf)
 ![Location](https://img.shields.io/badge/📍_Vellore,_India-555)
 ![Open to](https://img.shields.io/badge/open_to-internships-c2410c)
 
@@ -54,4 +55,4 @@
 - **Honest evaluation:** a model that scores 99.9% on Tuesday and 0% on Wednesday is a finding, not a footnote. So is an energy model that predicts 85% and measures 71%
 - **Software people enjoy using:** small touches like streaks and confetti matter
 
-<sub>📫 The best way to reach me is [LinkedIn](https://www.linkedin.com/in/akshaya-rajan-12a874317/).</sub>
+<sub>📫 The best way to reach me is [LinkedIn](https://www.linkedin.com/in/akshaya-rajan-cse/).</sub>
