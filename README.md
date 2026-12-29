@@ -16,6 +16,7 @@
 | 🩸 **[HemoLink](https://github.com/akshaya-codes/hemolink)** · [**live demo**](https://hemolink-iu68.onrender.com) | Blood bank & emergency donor network. FEFO allocation with PostgreSQL row locks, then MongoDB geospatial donor matching when stock runs out | React · Express · PostgreSQL · MongoDB |
 | 🌿 **[EcoLens](https://github.com/akshaya-codes/ecolens)** · [**live demo**](https://akshaya-codes.github.io/ecolens/) | Green code analyzer. Calibrates per-operation energy on your own CPU, prices every line, suggests rewrites, then compiles and runs both versions to verify the saving | Python · FastAPI · C · JavaScript |
 | 🛡️ **[Network Anomaly Detection](https://github.com/akshaya-codes/network-anomaly-detection)** | Can an intrusion detector use 70% fewer features? RFE vs. mutual information vs. correlation on CICIDS2017, with honest cross-day results | Python · scikit-learn · SHAP |
+| 🎧 **[Vinyl](https://github.com/akshaya-codes/vinyl)** · [**live demo**](https://akshaya-codes.github.io/vinyl/) | A memory journal with a soundtrack. Moods, stories and a song for every memory, in a music-player interface. Built for the Reframe UI/UX challenge | React · Tailwind · JavaScript |
 | 🎮 **[Gamified Study Planner](https://github.com/akshaya-codes/gamified-study-planner)** · [**live demo**](https://akshaya-codes.github.io/gamified-study-planner/) | Tasks, notes, Pomodoro, points and daily streaks. A to-do list that pays you in confetti | React · Express · SQLite |
 | 🏆 **[BeatBlitz Awards](https://github.com/akshaya-codes/Award_Management_System)** | Music award voting system with voter/admin roles and pie-chart results | Python · MySQL · Matplotlib |
 
@@ -47,7 +48,7 @@
 
 - **AWS Certified AI Practitioner** (2026)
 - **NRI Member Secretary**, VIT student council: helped run around 20 events
-- Hackathons and design challenges: **SWITCHuation** at graVITas '24, and **Reframe**, a UI/UX challenge reimagining a familiar landing page as a new product
+- Hackathons and design challenges: **SWITCHuation** at graVITas '24, and **Reframe**, a UI/UX challenge where we turned a music-streaming app into [Vinyl](https://github.com/akshaya-codes/vinyl)
 
 #### 💡 Things I care about
 
